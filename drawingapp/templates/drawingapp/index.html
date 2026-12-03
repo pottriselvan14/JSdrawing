@@ -1,0 +1,31 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Drawing Application</title>
+    <link rel="stylesheet" href="{% static 'drawingapp/style.css' %}">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Drawing Application</h1>
+        <p>Select a shape and draw using your mouse.</p>
+
+        <div class="toolbar">
+            <label for="shape">Select Shape:</label>
+
+            <select id="shape">
+                <option value="line">Line</option>
+                <option value="rectangle">Rectangle</option>
+                <option value="circle">Circle</option>
+            </select>
+
+            <button id="clearButton">Clear Canvas</button>
+        </div>
+
+        <canvas id="drawingCanvas" width="700" height="400"></canvas>
+    </div>
+
+    <script src="{% static 'drawingapp/script.js' %}"></script>
+</body>
+</html>
